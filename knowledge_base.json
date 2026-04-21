@@ -1,0 +1,132 @@
+{
+  "Undercut": {
+    "symptoms": {
+      "arus": "tinggi",
+      "speed": "tinggi",
+      "busur": "tinggi"
+    },
+    "mb": 0.9,
+    "description": "Cacat berupa cerukan pada logam induk",
+    "prevention": [
+      "Sesuaikan arus dengan WPS",
+      "Turunkan kecepatan las",
+      "Perpendek busur las (1.5x diameter elektroda)"
+    ]
+  },
+  "Porosity": {
+    "symptoms": {
+      "elektroda": "lembab",
+      "pengotor": "ada"
+    },
+    "mb": 0.8,
+    "description": "Lubang-lubang kecil pada logam las",
+    "prevention": [
+      "Oven elektroda sebelum digunakan",
+      "Bersihkan karat, minyak, dan air dari benda kerja",
+      "Atur tinggi busur 1.5x diameter kawat"
+    ]
+  },
+  "Slag Inclusion": {
+    "symptoms": {
+      "ampere": "rendah",
+      "bersih_slag": "kurang"
+    },
+    "mb": 0.85,
+    "description": "Slag (flux) yang terjebak di dalam lasan",
+    "prevention": [
+      "Bersihkan slag total sebelum las ulang",
+      "Sesuaikan ampere dengan WPS",
+      "Perbesar sudut kampuh (50-70 derajat)"
+    ]
+  },
+  "Tungsten Inclusion": {
+    "symptoms": {
+      "proses": "gtaw",
+      "tungsten": "tumpul"
+    },
+    "mb": 1.0,
+    "description": "Tungsten mencair ke dalam logam las (khusus GTAW)",
+    "prevention": [
+      "Runcingkan tungsten sebelum digunakan",
+      "Sesuaikan jarak tungsten",
+      "Ikuti range ampere pada prosedur"
+    ]
+  },
+  "Incomplete Penetration": {
+    "symptoms": {
+      "gap": "lebar",
+      "ampere": "rendah"
+    },
+    "mb": 0.8,
+    "description": "Pengelasan pada daerah akar tidak tembus",
+    "prevention": [
+      "Sesuaikan travel speed dengan WPS",
+      "Atur gap standar 2-4mm",
+      "Naikkan ampere sesuai rekomendasi"
+    ]
+  },
+  "Incomplete Fusion": {
+    "symptoms": {
+      "sudut": "salah",
+      "kampuh": "kecil"
+    },
+    "mb": 0.75,
+    "description": "Ketidaksempurnaan penyambungan logam las dan logam induk",
+    "prevention": [
+      "Perbaiki posisi sudut elektroda",
+      "Naikkan ampere",
+      "Bersihkan semua kotoran sebelum mengelas"
+    ]
+  },
+  "Over Spatter": {
+    "symptoms": {
+      "ampere": "tinggi",
+      "busur": "tinggi"
+    },
+    "mb": 0.7,
+    "description": "Percikan las berlebihan yang jadi cacat visual",
+    "prevention": [
+      "Turunkan arus",
+      "Jaga panjang busur",
+      "Oven elektroda (terutama low hydrogen)"
+    ]
+  },
+  "Hot Crack": {
+    "symptoms": {
+      "elektroda": "salah",
+      "heat_treatment": "tidak"
+    },
+    "mb": 0.9,
+    "description": "Retak saat proses pemadatan logam",
+    "prevention": [
+      "Gunakan elektroda yang sesuai (low hydrogen)",
+      "Lakukan preheat atau PWHT"
+    ]
+  },
+  "Cold Cracking": {
+    "symptoms": {
+      "cooling": "cepat",
+      "preheat": "tidak"
+    },
+    "mb": 0.9,
+    "description": "Retak yang muncul setelah beberapa waktu pengelasan",
+    "prevention": [
+      "Perlambat pendinginan",
+      "Lakukan pre-heat (untuk karbon ekuivalen > 0.40)",
+      "Sesuaikan arus dan kecepatan las"
+    ]
+  },
+  "Distorsi": {
+    "symptoms": {
+      "panas": "berlebih",
+      "tack_weld": "lemah"
+    },
+    "mb": 0.85,
+    "description": "Perubahan bentuk material akibat panas berlebih",
+    "prevention": [
+      "Sesuaikan arus dengan WPS",
+      "Tambah tack weld atau gunakan stopper",
+      "Persiapan pengelasan yang benar"
+    ]
+  }
+}
